@@ -15,7 +15,7 @@
   <a href="mailto:hazraarhan@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://drive.google.com/file/d/1wqSdDm1-hkx8P8xhLnFiOzzyXd-OM-jz/view?usp=drive_link">
+  <a href="https://drive.google.com/file/d/1SApe3ojU1i3OFGZhs6oV4CkJXgAL5wMT/view?usp=drive_link">
     <img src="https://img.shields.io/badge/Resume-FF4B4B?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
   </a>
 </p>
