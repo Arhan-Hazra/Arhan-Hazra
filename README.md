@@ -18,6 +18,9 @@
   <a href="https://drive.google.com/file/d/1SApe3ojU1i3OFGZhs6oV4CkJXgAL5wMT/view?usp=drive_link">
     <img src="https://img.shields.io/badge/Resume-FF4B4B?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
   </a>
+  <a href="https://arhankumarhazra.dpdns.org/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
 </p>
 
 ---
